@@ -18,7 +18,11 @@ Am folosit Paywright cu Typescript deoarece are suport nativ pentru:
 
 ## Instalare 
 
-Node.js trebuie sa fie instalat (https://nodejs.org)
+Node.js trebuie sa fie instalat (https://nodejs.org). Verifica ca Node s-a instalat corect.
+
+```bash
+node -v
+```
 Dupa ce s-a instalat, in folderul proiectului se ruleaza comenzile:
 
 ```bash
