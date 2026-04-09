@@ -16,14 +16,6 @@ Am folosit Paywright cu Typescript deoarece are suport nativ pentru:
 - `utils/` - base page, logger, env (pentru test, dev etc), framework error, price helpers
 
 
-Exemplu:
-```bash
-BASE_URL=https://www.saucedemo.com
-STANDARD_USER_USERNAME=standard_user
-STANDARD_USER_PASSWORD=secret_sauce
-HEADLESS=true
-```
-
 ## Instalare 
 
 Node.js trebuie sa fie instalat (https://nodejs.org)
