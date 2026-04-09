@@ -1,0 +1,20 @@
+{
+  "name": "saucedemo-playwright-pom-fixtures-ts",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript POM framework with fixtures for SauceDemo order placement regression",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:smoke": "playwright test -g @smoke",
+    "test:regression": "playwright test -g @regression",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.8.3",
+    "@types/node": "^22.13.10"
+  }
+}
