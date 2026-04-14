@@ -13,6 +13,10 @@ export class InventoryPage extends BasePage {
     this.shoppingCartBadge = page.locator('.shopping_cart_badge');
   }
 
+  public async navigate(): Promise<void> {
+    await this.page.goto('/inventory.html');
+  }
+
   private inventoryItemByName(productName: string): Locator {
     return this.page
       .locator('.inventory_item')

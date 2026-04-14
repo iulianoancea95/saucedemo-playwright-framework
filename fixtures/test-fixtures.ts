@@ -23,6 +23,7 @@ export interface AppFixtures {
   checkoutActions: CheckoutActions;
   standardUser: UserCredentials;
   loggedInStandardUser: Page;
+  loggedInPage: Page;
 }
 
 export const test = base.extend<AppFixtures>({
@@ -58,6 +59,10 @@ export const test = base.extend<AppFixtures>({
   },
   loggedInStandardUser: async ({ authActions, standardUser, page }, use) => {
     await authActions.loginAs(standardUser.username, standardUser.password);
+    await use(page);
+  },
+  loggedInPage: async ({ page, inventoryPage}, use) => {
+    await inventoryPage.navigate();
     await use(page);
   },
 });

@@ -20,7 +20,7 @@ test.describe('Order Placement Regression @regression @checkout', () => {
   });
 
   test('should place an order successfully with one item @smoke @happy-path', async ({
-    loggedInStandardUser,
+    loggedInPage,
     cartActions,
     checkoutActions,
     checkoutOverviewPage,
@@ -48,7 +48,7 @@ test.describe('Order Placement Regression @regression @checkout', () => {
   });
 
   test('should place an order successfully with multiple items @regression @happy-path', async ({
-    loggedInStandardUser,
+    loggedInPage, 
     cartActions,
     checkoutActions,
     checkoutOverviewPage,
@@ -76,7 +76,7 @@ test.describe('Order Placement Regression @regression @checkout', () => {
   });
 
   test('should validate required first name on checkout step one @regression @negative', async ({
-    loggedInStandardUser,
+    loggedInPage, 
     cartActions,
     checkoutStepOnePage,
     page,
@@ -91,7 +91,7 @@ test.describe('Order Placement Regression @regression @checkout', () => {
   });
 
   test('should validate required last name on checkout step one @regression @negative', async ({
-    loggedInStandardUser,
+    loggedInPage, 
     cartActions,
     checkoutStepOnePage,
     page,
@@ -106,7 +106,7 @@ test.describe('Order Placement Regression @regression @checkout', () => {
   });
 
   test('should validate required postal code on checkout step one @regression @negative', async ({
-    loggedInStandardUser,
+    loggedInPage, 
     cartActions,
     checkoutStepOnePage,
     page,
@@ -121,7 +121,7 @@ test.describe('Order Placement Regression @regression @checkout', () => {
   });
 
   test('should cancel checkout from customer information step @regression @cancel-flow', async ({
-    loggedInStandardUser,
+    loggedInPage, 
     cartActions,
     checkoutActions,
     cartPage,
@@ -136,7 +136,7 @@ test.describe('Order Placement Regression @regression @checkout', () => {
   });
 
   test('should cancel checkout from overview step @regression @cancel-flow', async ({
-    loggedInStandardUser,
+    loggedInPage, 
     cartActions,
     checkoutActions,
     inventoryPage,
@@ -152,7 +152,7 @@ test.describe('Order Placement Regression @regression @checkout', () => {
   });
 
   test('should remove an item before checkout and keep only remaining item in summary @regression @cart', async ({
-    loggedInStandardUser,
+    loggedInPage, 
     cartActions,
     cartPage,
     checkoutActions,
@@ -169,7 +169,7 @@ test.describe('Order Placement Regression @regression @checkout', () => {
   });
 
   test('should return to products page after successful order @regression @post-checkout', async ({
-    loggedInStandardUser,
+    loggedInPage, 
     cartActions,
     checkoutActions,
     inventoryPage,

@@ -18,6 +18,7 @@ export default defineConfig({
   use: {
     baseURL: ENV.baseUrl,
     headless: ENV.headless,
+    storageState: 'storageState.json',
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
@@ -25,6 +26,7 @@ export default defineConfig({
     actionTimeout: 15_000,
     navigationTimeout: 30_000,
   },
+  globalSetup: './global-setup.ts',
   projects: [
     {
       name: 'chromium',
