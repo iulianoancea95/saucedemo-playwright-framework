@@ -1,10 +1,10 @@
 # SauceDemo Playwright/TypeScript Framework 
 
 Am folosit Paywright cu Typescript deoarece are suport nativ pentru: 
--multiple browsere (Chromium, Firefox) 
--rularea testelor in paralel daca va fi cazul
--foloseste auto-waiting si retry-uri implicite ajuta ca testele sa fie mai stabile
--TypeScript foloseste tipuri statice ce ajuta la detectarea erolior mai din timp
+- multiple browsere (Chromium, Firefox) 
+- rularea testelor in paralel daca va fi cazul
+- foloseste auto-waiting si retry-uri implicite ajuta ca testele sa fie mai stabile
+- TypeScript foloseste tipuri statice ce ajuta la detectarea erolior mai din timp
 
 
 ## Structură
@@ -16,17 +16,13 @@ Am folosit Paywright cu Typescript deoarece are suport nativ pentru:
 - `utils/` - base page, logger, env (pentru test, dev etc), framework error, price helpers
 
 
-Exemplu:
-```bash
-BASE_URL=https://www.saucedemo.com
-STANDARD_USER_USERNAME=standard_user
-STANDARD_USER_PASSWORD=secret_sauce
-HEADLESS=true
-```
-
 ## Instalare 
 
-Node.js trebuie sa fie instalat (https://nodejs.org)
+Node.js trebuie sa fie instalat (https://nodejs.org). Verifica ca Node s-a instalat corect.
+
+```bash
+node -v
+```
 Dupa ce s-a instalat, in folderul proiectului se ruleaza comenzile:
 
 ```bash
