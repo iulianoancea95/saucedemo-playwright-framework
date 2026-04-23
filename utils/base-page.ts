@@ -17,9 +17,14 @@ export abstract class BasePage {
       Logger.success(stepName);
       return result;
     } catch (error) {
+      const screenshotPath = `screenshots/${Date.now()}-${stepName}.png`;
+
+      await this.page.screenshot({ path: screenshotPath });
+
       const readableMessage = this.buildReadableError(stepName, error, context);
-      Logger.error(readableMessage);
-      throw new FrameworkError(readableMessage, context, error);
+      Logger.error(`${readableMessage} | Screenshot: ${screenshotPath}`);
+
+      throw new FrameworkError(readableMessage, { ...context, screenshotPath }, error);
     }
   }
 
