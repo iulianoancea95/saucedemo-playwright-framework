@@ -1,10 +1,10 @@
 # SauceDemo Playwright/TypeScript Framework 
 
-Am folosit Paywright cu Typescript deoarece are suport nativ pentru: 
-- multiple browsere (Chromium, Firefox) 
-- rularea testelor in paralel daca va fi cazul
+Am folosit Paywright cu Typescript deoarece: 
+- are suport nativ pentru multiple browsere (Chromium, Firefox) si pentru rularea testelor in paralel
 - foloseste auto-waiting si retry-uri implicite ajuta ca testele sa fie mai stabile
 - TypeScript foloseste tipuri statice ce ajuta la detectarea erolior mai din timp
+- foloeste storage state pentru a salva sesiunea si a o reutilza in toate testele
 
 
 ## Structură
