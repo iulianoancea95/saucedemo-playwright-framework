@@ -2,9 +2,9 @@
 
 I used Paywright cu Typescript for the following reasons: 
 - native support for multiple browsers (Chromium, Firefox) and for parallel running of test cases
-- uses auto-waiting and implicit retry's to reduce flaky tests
+- uses auto-waiting and implicit retries to reduce flaky tests
 - TypeScript uses static types in order to identify errors early 
-- uses storage state for saving the current session in order to use in next following tests
+- uses storage to bypass repetitive login steps
 
 
 ## Structure
@@ -23,7 +23,7 @@ Node.js has to be installed (https://nodejs.org). Verify Node is installed.
 ```bash
 node -v
 ```
-After instalation, in the root project folder issue the following commands:
+After installation, in the root project folder issue the following commands:
 
 ```bash
 npm install
