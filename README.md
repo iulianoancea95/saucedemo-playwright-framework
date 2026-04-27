@@ -7,7 +7,7 @@ I used Paywright cu Typescript for the following reasons:
 - uses storage state for saving the current session in order to use in next following tests
 
 
-## Structură
+## Structure
 - `pages/` - page objects (POM structure)
 - `actions/` - business flow actions
 - `fixtures/` - custom Playwright fixtures (to inject pages and actions in tests)
