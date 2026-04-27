@@ -1,36 +1,36 @@
 # SauceDemo Playwright/TypeScript Framework 
 
-Am folosit Paywright cu Typescript deoarece: 
-- are suport nativ pentru multiple browsere (Chromium, Firefox) si pentru rularea testelor in paralel
-- foloseste auto-waiting si retry-uri implicite ajuta ca testele sa fie mai stabile
-- TypeScript foloseste tipuri statice ce ajuta la detectarea erolior mai din timp
-- foloeste storage state pentru a salva sesiunea si a o reutilza in toate testele
+I used Paywright cu Typescript for the following reasons: 
+- native support for multiple browsers (Chromium, Firefox) and for parallel running of test cases
+- uses auto-waiting and implicit retry's to reduce flaky tests
+- TypeScript uses static types in order to identify errors early 
+- uses storage state for saving the current session in order to use in next following tests
 
 
 ## Structură
-- `pages/` - page objects (pe structura POM)
+- `pages/` - page objects (POM structure)
 - `actions/` - business flow actions
-- `fixtures/` - custom Playwright fixtures (injecteaza pages si actions in teste)
-- `tests/` - test specs cu assertions și hooks (beforeEach si afterEach)
+- `fixtures/` - custom Playwright fixtures (to inject pages and actions in tests)
+- `tests/` - test specs with assertions and hooks (beforeEach and afterEach)
 - `test-data/` - users, checkout data, products
-- `utils/` - base page, logger, env (pentru test, dev etc), framework error, price helpers
+- `utils/` - base page, logger, env (for test, dev etc), framework error, price helpers
 
 
-## Instalare 
+## Installation 
 
-Node.js trebuie sa fie instalat (https://nodejs.org). Verifica ca Node s-a instalat corect.
+Node.js has to be installed (https://nodejs.org). Verify Node is installed.
 
 ```bash
 node -v
 ```
-Dupa ce s-a instalat, in folderul proiectului se ruleaza comenzile:
+After instalation, in the root project folder issue the following commands:
 
 ```bash
 npm install
 npx playwright install
 ```
 
-## Comenzi utile (pentru rularea testelor)
+## Run the tests using the following commands
 ```bash
 npm test
 npm run test:headed
@@ -41,7 +41,7 @@ npm run typecheck
 npm run report
 ```
 
-## Exemple de tag-uri
+## Tags examples
 - `@smoke`
 - `@regression`
 - `@negative`
